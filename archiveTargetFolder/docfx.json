@@ -1,8 +1,40 @@
 {
   "build": {
     "content": [
+      {
+        "files": [
+          "**/*.md",
+          "**/*.yml"
+        ],
+        "exclude": [
+          "**/obj/**",
+          "**/includes/**",
+          "_themes/**",
+          "_themes.pdf/**",
+          "**/docfx.json",
+          "_repo.en-us/**",
+          "README.md",
+          "LICENSE",
+          "LICENSE-CODE",
+          "ThirdPartyNotices.md"
+        ]
+      }
     ],
     "resource": [
+      {
+        "files": [
+          "**/*.png",
+          "**/*.jpg"
+        ],
+        "exclude": [
+          "**/obj/**",
+          "**/includes/**",
+          "_themes/**",
+          "_themes.pdf/**",
+          "**/docfx.json",
+          "_repo.en-us/**"
+        ]
+      }
     ],
     "overwrite": [],
     "externalReference": [],
@@ -11,7 +43,7 @@
     },
     "fileMetadata": {},
     "template": [],
-    "dest": "archive-template",
+    "dest": "E2EArchiveTarget_4f4f5eef-d009-4356-b3fc-e461547749c0",
     "markdownEngineName": "markdig"
   }
 }
